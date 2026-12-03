@@ -3,6 +3,7 @@
 <title>Η Ελιά: Λειτουργία & Σωστό Κλάδεμα</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&family=Commissioner:wght@400;500;600;700&display=swap">
 <style>
+*{box-sizing:border-box} h1,h2,h3,p,ul{margin:0}
 :root {
   --dark: #1F3A2B;
   --light: #F4F1E8;
@@ -74,17 +75,33 @@ table.data { font-size: 28px; color: var(--body); width: 100%; }
 .rule .n { font-family: 'Noto Serif', Georgia, serif; font-size: 44px; font-weight: 700; color: var(--accent); width: 56px; flex: none; line-height: 1.1; }
 .rule .txt { font-size: 28px; }
 
+section a { color: #2F5E8C; }
+.cap { font-size: 24px; line-height: 1.35; color: var(--muted); }
+.photo { border-radius: 16px; object-fit: cover; }
+.vid { display: flex; gap: 16px; align-items: center; background: var(--dark); border-radius: 12px; padding: 14px 24px; align-self: flex-start; }
+.vid x-icon { color: var(--gold); width: 36px; height: 36px; }
+.vid .vt { font-size: 24px; line-height: 1.3; color: var(--light); }
+.vid a { color: var(--gold); }
+.badge { position: absolute; width: 48px; height: 48px; border-radius: 24px; background: var(--accent); color: var(--light); font-size: 26px; font-weight: 700; line-height: 48px; text-align: center; }
+.term { display: flex; gap: 20px; align-items: flex-start; }
+.term .bn { width: 44px; height: 44px; border-radius: 22px; background: var(--accent); color: var(--light); font-size: 24px; font-weight: 700; line-height: 44px; text-align: center; flex: none; }
+.term .txt { font-size: 28px; }
+.stage { flex: 1; background: var(--paper); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+section.alt .stage { background: var(--light); }
+.stage .body { padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+.stage .when { font-size: 24px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); }
+
 @keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
 .in { animation: rise 600ms ease-out both; animation-delay: calc(var(--i, 0) * 120ms); }
 
 html,body{margin:0;height:100%;background:#111;overflow:hidden}
-*{box-sizing:border-box} h1,h2,h3,p,ul{margin:0}
 #stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0}
 #stage>section{position:absolute;inset:0;width:1920px;height:1080px;display:none;overflow:hidden}
 #stage>section.on{display:flex}
 section>aside{display:none}
 body.notes section.on>aside{display:block;position:absolute;left:0;right:0;bottom:0;background:rgba(0,0,0,.85);color:#eee;font:24px/1.4 Arial,sans-serif;padding:24px 128px}
 x-shape[kind=arrow-right]{display:block;clip-path:polygon(0 30%,60% 30%,60% 0,100% 50%,60% 100%,60% 70%,0 70%)}
+x-icon[name=Play]{display:block;flex:none;background:currentColor;clip-path:polygon(20% 10%,90% 50%,20% 90%)}
 #hud{position:fixed;right:16px;bottom:12px;color:#aaa;font:14px Arial,sans-serif}
 </style></head><body>
 <div id="stage">
@@ -178,6 +195,65 @@ x-shape[kind=arrow-right]{display:block;clip-path:polygon(0 30%,60% 30%,60% 0,10
 <h2 class="dark-title in" style="--i:0;width:1400px;margin-bottom:0">Πριν κόψεις ένα κλαδί, κατάλαβε τι θα «απαντήσει» το δέντρο.</h2>
 <p class="dark-sub in" style="--i:1;width:1300px">Κάθε τομή είναι ένα μήνυμα. Η ελιά αντιδρά με βάση τις ορμόνες της, το φως και την ισορροπία ανάμεσα σε ρίζα και κόμη.</p>
 <aside>Μετάβαση από τα οικονομικά στη φυσιολογία του δέντρου.</aside>
+</section>
+<section id="anatomy">
+<p class="eyebrow">Το λεξιλόγιο του κλαδέματος</p>
+<h2>Τα μέρη της ελιάς που κόβουμε ή κρατάμε</h2>
+<div class="cols">
+<div style="position:relative;width:760px;height:620px;flex:none">
+<svg aria-label="Σχέδιο ελιάς με αριθμημένα μέρη: κορμός, βραχίονες, κλάδοι, βλαστοί της χρονιάς, λαίμαργος, ποδιά, παραφυάδες" width="760" height="620" viewBox="0 0 760 620" style="position:absolute;left:0;top:0;width:760px;height:620px">
+<rect x="20" y="588" width="720" height="6" fill="#B8A77E"/>
+<circle cx="170" cy="230" r="80" fill="#6E8B3D"/>
+<circle cx="260" cy="170" r="70" fill="#7C9A48"/>
+<circle cx="380" cy="130" r="60" fill="#6E8B3D"/>
+<circle cx="510" cy="170" r="70" fill="#7C9A48"/>
+<circle cx="610" cy="240" r="80" fill="#6E8B3D"/>
+<circle cx="120" cy="505" r="42" fill="#7C9A48"/>
+<path d="M340 590 C350 520 355 470 360 420 L410 420 C412 470 418 520 430 590 Z" fill="#6B4F35"/>
+<g stroke="#6B4F35" fill="none" stroke-linecap="round">
+<path d="M370 425 C330 360 260 320 190 270" stroke-width="18"/>
+<path d="M395 422 C400 340 395 250 385 170" stroke-width="16"/>
+<path d="M405 425 C450 370 520 320 600 280" stroke-width="18"/>
+<path d="M250 315 C230 270 210 240 175 200" stroke-width="9"/>
+<path d="M530 330 C560 300 590 260 610 220" stroke-width="9"/>
+<path d="M290 345 C220 380 160 440 120 510" stroke-width="8"/>
+</g>
+<path d="M312 348 L318 205" stroke="#A9C25A" stroke-width="7" stroke-linecap="round"/>
+<g stroke="#A9C25A" stroke-width="5" stroke-linecap="round">
+<path d="M346 586 L312 522"/><path d="M352 586 L334 508"/><path d="M425 586 L462 520"/>
+</g>
+</svg>
+<p class="badge" style="left:395px;top:470px">1</p>
+<p class="badge" style="left:448px;top:350px">2</p>
+<p class="badge" style="left:612px;top:205px">3</p>
+<p class="badge" style="left:86px;top:150px">4</p>
+<p class="badge" style="left:330px;top:230px">5</p>
+<p class="badge" style="left:40px;top:470px">6</p>
+<p class="badge" style="left:470px;top:520px">7</p>
+</div>
+<div class="col" style="gap:18px;justify-content:center">
+<div class="term"><p class="bn">1</p><p class="txt"><b>Κορμός:</b> από το έδαφος ως το πρώτο διακλάδωμα.</p></div>
+<div class="term"><p class="bn">2</p><p class="txt"><b>Βραχίονες:</b> οι 3–4 χοντροί σκελετικοί κλάδοι.</p></div>
+<div class="term"><p class="bn">3</p><p class="txt"><b>Κλάδοι:</b> πάνω στους βραχίονες, φέρουν τη βλάστηση.</p></div>
+<div class="term"><p class="bn">4</p><p class="txt"><b>Βλαστοί της χρονιάς:</b> στην περιφέρεια, εδώ θα έρθει ο καρπός.</p></div>
+<div class="term"><p class="bn">5</p><p class="txt"><b>Λαίμαργος:</b> κατακόρυφος, ζωηρός, άκαρπος για χρόνια.</p></div>
+<div class="term"><p class="bn">6</p><p class="txt"><b>Ποδιά:</b> χαμηλό κλαδί που κρέμεται ή ακουμπά στο έδαφος.</p></div>
+<div class="term"><p class="bn">7</p><p class="txt"><b>Παραφυάδες:</b> βλαστοί από τη βάση του κορμού.</p></div>
+</div>
+</div>
+<aside>Πριν μιλήσουμε για τομές, συμφωνούμε στους όρους. Οι βραχίονες είναι ο μόνιμος σκελετός· οι βλαστοί της χρονιάς είναι η παραγωγή της επόμενης χρονιάς· λαίμαργοι, παραφυάδες και ποδιές είναι συνήθως αυτά που αφαιρούμε.</aside>
+</section>
+<section id="cycle" class="alt">
+<p class="eyebrow">Ο ετήσιος κύκλος</p>
+<h2>Ένας χρόνος στη ζωή της ελιάς</h2>
+<div class="row" style="align-items:stretch;gap:24px;margin-bottom:36px">
+<div class="stage in" style="--i:0"><img class="photo" src="images/shears.jpg" alt="Κλάδεμα ελιάς με ψαλίδι χειρός" style="width:100%;height:190px;border-radius:0"><div class="body"><p class="when">Δεκ – Μαρ</p><h3>Λήθαργος & κλάδεμα</h3><p class="cap">Το χειμωνιάτικο κρύο βοηθά τους οφθαλμούς να γίνουν ανθοφόροι.</p></div></div>
+<div class="stage in" style="--i:1"><img class="photo" src="images/buds.jpg" alt="Ανθοταξίες σε μπουμπούκι στις μασχάλες των φύλλων" style="width:100%;height:190px;border-radius:0"><div class="body"><p class="when">Μαρ – Απρ</p><h3>Ανθοταξίες & νέοι βλαστοί</h3><p class="cap">Τα μπουμπούκια βγαίνουν στον περσινό βλαστό· μαζί ξεκινά ο φετινός.</p></div></div>
+<div class="stage in" style="--i:2"><img class="photo" src="images/flowers.jpg" alt="Ανθισμένες ανθοταξίες ελιάς" style="width:100%;height:190px;border-radius:0"><div class="body"><p class="when">Μάι – Ιουν</p><h3>Άνθιση & καρπόδεση</h3><p class="cap">Λίγα από τα χιλιάδες άνθη δένουν καρπό. Τον Ιούλιο σκληραίνει ο πυρήνας.</p></div></div>
+<div class="stage in" style="--i:3"><img class="photo" src="images/crete.jpg" alt="Ελιές Κορωνέικης που αλλάζουν χρώμα στη Σητεία" style="width:100%;height:190px;border-radius:0"><div class="body"><p class="when">Σεπ – Ιαν</p><h3>Ελαιογένεση & συγκομιδή</h3><p class="cap">Ο καρπός γεμίζει λάδι και αλλάζει χρώμα. Ακολουθεί το μάζεμα.</p></div></div>
+</div>
+<p class="txt in" style="--i:4"><b>Το κλειδί:</b> ο βλαστός που μεγαλώνει φέτος (άνοιξη και φθινόπωρο) είναι ο καρποφόρος βλαστός του χρόνου. Ό,τι τον βοηθά (φως, νερό το καλοκαίρι, ήπιο κλάδεμα) χτίζει την επόμενη σοδειά.</p>
+<aside>Η ελιά έχει δύο κύματα βλάστησης: την άνοιξη και, αν υπάρχει υγρασία, το φθινόπωρο. Ένα πολύ βαρύ φορτίο καρπού «τρώει» τους πόρους και φρενάρει τη βλάστηση· έτσι ξεκινά η παρενιαυτοφορία. Φωτογραφίες: Wikimedia Commons (βλ. τελευταία διαφάνεια).</aside>
 </section>
 <section id="fruiting">
 <p class="eyebrow">Καρποφορία και φως</p>
@@ -433,6 +509,7 @@ x-shape[kind=arrow-right]{display:block;clip-path:polygon(0 30%,60% 30%,60% 0,10
 <div class="stat"><p class="num" style="font-size:44px">Περισσότερη</p><p class="lbl">παραγωγική βλάστηση</p></div>
 <div class="stat"><p class="num" style="font-size:44px">Καλύτερα</p><p class="lbl">αποτελέσματα και χαμηλότερο κόστος</p></div>
 </div>
+<div class="vid in" style="--i:4;margin-top:32px"><x-icon name="Play"></x-icon><p class="vt">Βίντεο: <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=rW5Qg9OcMow">Λαίμαργοι της ελιάς, πώς τους διαχειριζόμαστε</a> (Μ. Φραγκιαδάκης)</p></div>
 <aside>Ένας λαίμαργος σε σωστό σημείο μπορεί να γίνει το νέο καρποφόρο κλαδί σε 2–3 χρόνια. Οι υπόλοιποι αφαιρούνται εξαρχής, πριν ξυλοποιηθούν και απαιτήσουν μεγάλη τομή.</aside>
 </section>
 <section id="when">
@@ -456,6 +533,37 @@ x-shape[kind=arrow-right]{display:block;clip-path:polygon(0 30%,60% 30%,60% 0,10
 </div>
 <aside>Το κλάδεμα μετά τη συγκομιδή και πριν την άνθιση είναι η γενική σύσταση των γεωργικών προειδοποιήσεων του ΥΠΑΑΤ. Τοπικά, προσαρμόζουμε ανάλογα με παγετούς και βροχές.</aside>
 </section>
+<section id="thin" class="alt">
+<p class="eyebrow">Δύο τύποι τομής</p>
+<h2>Αραίωμα ή κορυφολόγημα;</h2>
+<div class="row" style="align-items:stretch;gap:48px">
+<div class="card in" style="--i:0;background:#F4F1E8;border-top:8px solid #3F78A8">
+<svg aria-label="Αραίωμα: ένας ολόκληρος κλάδος αφαιρείται από τη βάση του και η κόμη ανοίγει" width="700" height="280" viewBox="0 0 700 280" style="width:700px;height:280px">
+<path d="M40 260 C200 220 380 160 660 80" stroke="#6B4F35" stroke-width="16" fill="none" stroke-linecap="round"/>
+<path d="M220 212 C240 150 260 110 290 60" stroke="#6B4F35" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M520 120 C540 80 560 50 590 20" stroke="#6B4F35" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M370 168 C390 120 410 80 440 40" stroke="#B8A77E" stroke-width="9" fill="none" stroke-dasharray="12 10" stroke-linecap="round"/>
+<path d="M352 176 L392 160" stroke="#3F78A8" stroke-width="8"/>
+<g fill="#6E8B3D"><circle cx="290" cy="60" r="34"/><circle cx="590" cy="30" r="30"/><circle cx="660" cy="80" r="34"/></g>
+</svg>
+<h3>Αραίωμα: ολόκληρος κλάδος από τη βάση του</h3>
+<p class="txt">Ανοίγει την κόμη και μπαίνει φως, με ήπια αντίδραση. Είναι η βασική τομή στην ενήλικη ελιά.</p>
+</div>
+<div class="card in" style="--i:1;background:#F4F1E8;border-top:8px solid #C8892A">
+<svg aria-label="Κορυφολόγημα: ο κλάδος κόβεται στη μέση και από κάτω πετάγεται μια σκούπα από κατακόρυφους βλαστούς" width="700" height="280" viewBox="0 0 700 280" style="width:700px;height:280px">
+<path d="M40 260 C160 230 280 190 400 150" stroke="#6B4F35" stroke-width="16" fill="none" stroke-linecap="round"/>
+<path d="M392 132 L410 172" stroke="#C8892A" stroke-width="8"/>
+<path d="M400 150 C440 136 520 110 660 80" stroke="#B8A77E" stroke-width="10" fill="none" stroke-dasharray="12 10"/>
+<g stroke="#A9C25A" stroke-width="6" stroke-linecap="round">
+<path d="M360 162 L350 50"/><path d="M380 156 L384 40"/><path d="M340 168 L320 70"/><path d="M395 150 L415 60"/><path d="M320 175 L300 95"/>
+</g>
+</svg>
+<h3>Κορυφολόγημα: κοπή στη μέση του κλάδου</h3>
+<p class="txt">Ξυπνούν όλοι οι οφθαλμοί κάτω από την τομή: «σκούπα» από λαίμαργους. Μόνο για διαμόρφωση ή ανανέωση.</p>
+</div>
+</div>
+<aside>Σύμφωνα με το UC ANR, το μεγαλύτερο μέρος του κλαδέματος της ελιάς είναι τομές αραιώματος. Κάθε κορυφολόγημα σπάει την κυριαρχία της κορυφής (διαφάνεια με τις ορμόνες) και προκαλεί πύκνωμα ακριβώς κάτω από την τομή.</aside>
+</section>
 <section id="rules" class="alt">
 <p class="eyebrow">Κανόνες κλαδέματος</p>
 <h2>Έξι κανόνες για κάθε δέντρο</h2>
@@ -468,6 +576,24 @@ x-shape[kind=arrow-right]{display:block;clip-path:polygon(0 30%,60% 30%,60% 0,10
 <div class="rule in" style="--i:5"><p class="n">6</p><p class="txt"><b>Σταδιακά.</b> Χαμηλώνουμε ύψος και ανανεώνουμε βραχίονες σε 2–3 χρόνια, όχι μονομιάς.</p></div>
 </div>
 <aside>Ο κανόνας του 30% είναι το «φρένο» μας. Αν ένα δέντρο θέλει πολύ περισσότερο, μοιράζουμε τη δουλειά σε δύο ή τρεις χειμώνες. Ποδιές: τα χαμηλά κλαδιά που κρέμονται ή ακουμπούν στο έδαφος.</aside>
+</section>
+<section id="steps">
+<p class="eyebrow">Κλάδεμα καρποφορίας βήμα-βήμα</p>
+<h2>Μπροστά σε ένα ενήλικο δέντρο: με ποια σειρά</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;column-gap:96px;row-gap:28px;margin-bottom:40px">
+<div class="rule in" style="--i:0"><p class="n">1</p><p class="txt"><b>Κάνε έναν κύκλο</b> γύρω από το δέντρο. Αποφάσισε τι θα κόψεις πριν κόψεις.</p></div>
+<div class="rule in" style="--i:1"><p class="n">2</p><p class="txt"><b>Ξερά, σπασμένα, άρρωστα</b> κλαδιά φεύγουν πρώτα.</p></div>
+<div class="rule in" style="--i:2"><p class="n">3</p><p class="txt"><b>Παραφυάδες και ποδιές</b> που ακουμπούν στο έδαφος.</p></div>
+<div class="rule in" style="--i:3"><p class="n">4</p><p class="txt"><b>Άνοιξε το κέντρο:</b> λαίμαργοι και κλαδιά που στρέφονται προς τα μέσα.</p></div>
+<div class="rule in" style="--i:4"><p class="n">5</p><p class="txt"><b>Αραίωσε την περιφέρεια,</b> ώστε τα κλαδιά να μη σκιάζουν το ένα το άλλο.</p></div>
+<div class="rule in" style="--i:5"><p class="n">6</p><p class="txt"><b>Χαμήλωσε το ύψος</b> αν χρειάζεται, κόβοντας πάνω σε πλάγιο κλαδί.</p></div>
+<div class="rule in" style="--i:6"><p class="n">7</p><p class="txt"><b>Σταμάτα στο ~30%</b> και ξανακοίτα το δέντρο από μακριά.</p></div>
+</div>
+<div class="row" style="gap:24px">
+<div class="vid"><x-icon name="Play"></x-icon><p class="vt">Βίντεο: <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=vFG7dDLmOdQ">Κλάδεμα ελιάς για αρχάριους</a></p></div>
+<div class="vid"><x-icon name="Play"></x-icon><p class="vt">Βίντεο: <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=935ASOn54co">Κλάδεμα καρποφορίας</a></p></div>
+</div>
+<aside>Η σειρά έχει σημασία: τα «υποχρεωτικά» (ξερά, άρρωστα, παραφυάδες) καλύπτουν συχνά το μισό της δουλειάς, και μετά βλέπουμε καθαρά πόσο ακόμα χρειάζεται. Αν φτάσουμε στο 30% και το δέντρο θέλει κι άλλο, συνεχίζουμε του χρόνου. Βίντεο: kostas Agapitos (YouTube), Τα Μυστικά του Κήπου (YouTube).</aside>
 </section>
 <section id="cut">
 <p class="eyebrow">Η σωστή τομή</p>
@@ -491,6 +617,23 @@ x-shape[kind=arrow-right]{display:block;clip-path:polygon(0 30%,60% 30%,60% 0,10
 </div>
 </div>
 <aside>Η «διαμερισματοποίηση» είναι ο μηχανισμός με τον οποίο τα δέντρα απομονώνουν τη βλάβη σε διαμερίσματα αντί να την επουλώνουν. Είναι ο πρώτος από τους τρεις πυλώνες της σωστής εκπαίδευσης στο κλάδεμα.</aside>
+</section>
+<section id="formation" class="alt">
+<p class="eyebrow">Κλάδεμα διαμόρφωσης</p>
+<h2>Το νεαρό δέντρο: χτίζουμε τον σκελετό</h2>
+<div class="cols">
+<div class="col" style="flex:none;width:400px;gap:12px">
+<img class="photo" src="images/young1.jpg" alt="Νεαρό δέντρο ελιάς σε πειραματικό κλάδεμα διαμόρφωσης, φωτογραφία του 1934" style="width:400px;height:560px">
+<p class="cap">Νεαρή ελιά σε πείραμα διαμόρφωσης (Καλιφόρνια, 1934).</p>
+</div>
+<div class="col" style="gap:16px">
+<div class="card" style="flex:none;padding:24px 32px"><h3>Έτος 1 · Φύτευση</h3><p class="txt">Στήριγμα και κορμός 80–100 cm. Αφαιρούμε μόνο τους βλαστούς χαμηλά στον κορμό. Κάθε φύλλο που μένει τρέφει ρίζα.</p></div>
+<div class="card" style="flex:none;padding:24px 32px"><h3>Έτη 2–3 · Επιλογή βραχιόνων</h3><p class="txt">Κρατάμε 3–4 βραχίονες σε διαφορετικές κατευθύνσεις και ύψη, με ανοιχτή γωνία. Αφαιρούμε όσους ανταγωνίζονται.</p></div>
+<div class="card" style="flex:none;padding:24px 32px"><h3>Έτος 4+ · Είσοδος στην παραγωγή</h3><p class="txt">Ελάχιστο κλάδεμα, μόνο άνοιγμα του κέντρου. Το αυστηρό κλάδεμα καθυστερεί την καρποφορία.</p></div>
+<div class="vid"><x-icon name="Play"></x-icon><p class="vt">Βίντεο: <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=0VZDzEGctOA">Κλάδεμα νεαρών δέντρων, 1ος/2ος χρόνος</a></p></div>
+</div>
+</div>
+<aside>Πηγές: UC ANR (μην κλαδεύετε πολύ τα πρώτα χρόνια), ΓΠΑ (Ρούσσος: το αυστηρότερο κλάδεμα καθυστερεί την είσοδο στην καρποφορία). Ο κορμός γίνεται ψηλότερος (περίπου 1 m ή και παραπάνω) αν θα χρησιμοποιηθούν δονητές για τη συγκομιδή. Φωτογραφία: Internet Archive Book Images, χωρίς περιορισμούς.</aside>
 </section>
 <section id="alternate" class="alt">
 <p class="eyebrow">Παρενιαυτοφορία</p>
@@ -524,19 +667,78 @@ x-shape[kind=arrow-right]{display:block;clip-path:polygon(0 30%,60% 30%,60% 0,10
 </div>
 <aside>Βοηθούν επίσης η έγκαιρη συγκομιδή και η επαρκής άρδευση και θρέψη το καλοκαίρι, όταν σχηματίζονται οι βλαστοί της επόμενης χρονιάς. Πηγή: ΓΠΑ (Ρούσσος), οδηγίες Δήμου Βισαλτίας.</aside>
 </section>
+<section id="renewal">
+<p class="eyebrow">Κλάδεμα ανανέωσης</p>
+<h2>Γερασμένα δέντρα: ανανέωση σε 2–3 χρόνια</h2>
+<div class="cols">
+<div class="col" style="flex:none;width:720px;gap:12px">
+<img class="photo" src="images/naxos.jpg" alt="Αιωνόβιοι ελαιώνες στη Νάξο" style="width:720px;height:480px">
+<p class="cap">Αιωνόβιος ελαιώνας στη Νάξο. Τα παλιά δέντρα ανανεώνονται, δεν ξεριζώνονται.</p>
+</div>
+<div class="col" style="gap:24px">
+<div class="key"><div class="dot leaf"></div><p class="txt" style="font-size:28px"><b>Πότε:</b> βλάστηση μόνο στις άκρες, γυμνοί βραχίονες, ύψος που δεν μαζεύεται, ή μετά από παγετό ή φωτιά.</p></div>
+<div class="key"><div class="dot leaf"></div><p class="txt" style="font-size:28px"><b>Πώς:</b> ένας ή δύο βραχίονες κάθε χειμώνα, όχι όλο το δέντρο μαζί.</p></div>
+<div class="key"><div class="dot leaf"></div><p class="txt" style="font-size:28px"><b>Μετά:</b> από τους λαίμαργους που θα βγουν, κρατάμε 1–2 σε καλή θέση ως νέους βραχίονες.</p></div>
+<div class="key"><div class="dot leaf"></div><p class="txt" style="font-size:28px"><b>Αποτέλεσμα:</b> η παραγωγή πέφτει προσωρινά και επανέρχεται σε 2–3 χρόνια.</p></div>
+<div class="vid"><x-icon name="Play"></x-icon><p class="vt">Βίντεο: <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=ykwzONSbgu4">Κλάδεμα ανανέωσης σε ελιά</a></p></div>
+</div>
+</div>
+<aside>Εδώ ο λαίμαργος γίνεται σύμμαχος: είναι το υλικό για τον νέο σκελετό. Η σταδιακή ανανέωση κρατά πάντα αρκετή κόμη για να τρέφεται η ρίζα, ώστε η αντίδραση να μην είναι βίαιη. Πηγές: in.gr / agro-in (κλάδεμα ανανέωσης), Wikifarmer (αποκατάσταση από παγετό ή πυρκαγιά). Φωτογραφία: Bouke ten Cate, CC BY 4.0.</aside>
+</section>
+<section id="residues" class="alt">
+<p class="eyebrow">Μετά το κλάδεμα</p>
+<h2>Τα κλαδέματα είναι λίπασμα, όχι σκουπίδι</h2>
+<div class="cols">
+<div class="col" style="flex:none;width:760px;gap:12px">
+<img class="photo" src="images/prunings.jpg" alt="Ελαιώνας στην Απουλία με τα κλαδέματα σε σειρές ανάμεσα στα δέντρα" style="width:760px;height:570px">
+<p class="cap">Ελαιώνας στο Οστούνι (Απουλία): τα κλαδέματα σε σειρές, έτοιμα για θρυμματισμό.</p>
+</div>
+<div class="col" style="gap:24px">
+<div class="card" style="flex:none;padding:32px"><h3>Θρυμματισμός στο χωράφι</h3><p class="txt">Επιστρέφει οργανική ουσία, κρατά υγρασία και προστατεύει από τη διάβρωση.</p></div>
+<div class="card" style="flex:none;padding:32px"><h3>Όχι κάψιμο</h3><p class="txt">Κίνδυνος πυρκαγιάς· απαγορεύεται στην αντιπυρική περίοδο (1/5–31/10).</p></div>
+<div class="card" style="flex:none;padding:32px"><h3>Εξαίρεση: τα άρρωστα</h3><p class="txt">Κλαδιά με καρκίνο ή ξυλοφάγα απομακρύνονται από τον ελαιώνα.</p></div>
+</div>
+</div>
+<aside>Σε μικρές εκτάσεις, ένας ενοικιαζόμενος θρυμματιστής ή η συνεργασία με γείτονες κάνει τη δουλειά οικονομική. Για το κάψιμο εκτός αντιπυρικής περιόδου ισχύουν τοπικοί κανόνες της Πυροσβεστικής. Φωτογραφία: Ian Alexander, CC BY-SA 4.0.</aside>
+</section>
+<section id="mistakes">
+<p class="eyebrow">Τι να αποφύγετε</p>
+<h2>Τα έξι πιο συχνά λάθη στο κλάδεμα</h2>
+<div class="cols">
+<div class="col" style="flex:none;width:600px;gap:12px">
+<img class="photo" src="images/pruning.jpg" alt="Ελιές σε πεζοδρόμιο κουρεμένες σε διακοσμητικές μπάλες" style="width:600px;height:450px">
+<p class="cap">Διακοσμητικό «κούρεμα» σε δημόσιο χώρο: ωραίο σχήμα, ακατάλληλο για παραγωγή.</p>
+</div>
+<div class="col" style="gap:20px">
+<div class="rule"><p class="n">1</p><p class="txt"><b>«Κούρεμα» της κόμης</b> σαν θάμνο: χιλιάδες λαίμαργοι, σκιά μέσα.</p></div>
+<div class="rule"><p class="n">2</p><p class="txt"><b>Αυστηρό κλάδεμα κάθε 3–4 χρόνια</b> αντί για ήπιο κάθε χρόνο.</p></div>
+<div class="rule"><p class="n">3</p><p class="txt"><b>Μακριοί, γυμνοί βραχίονες:</b> ο καρπός απομακρύνεται και τα κλαδιά σπάνε.</p></div>
+<div class="rule"><p class="n">4</p><p class="txt"><b>Κούτσουρα</b> ή τομές σύρριζα στον κορμό.</p></div>
+<div class="rule"><p class="n">5</p><p class="txt"><b>Κλάδεμα με βροχή</b> και χωρίς απολύμανση εργαλείων.</p></div>
+<div class="rule"><p class="n">6</p><p class="txt"><b>Πολύ άζωτο</b> πάνω σε αυστηρό κλάδεμα: «έκρηξη» άκαρπης βλάστησης.</p></div>
+<div class="vid"><x-icon name="Play"></x-icon><p class="vt">Βίντεο: <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=Ocff2QZazMM">Λάθη στο κλάδεμα: μακριοί βραχίονες</a></p></div>
+</div>
+</div>
+<aside>Κάθε λάθος εδώ συνδέεται με κάτι που είδαμε: το κούρεμα σπάει την κυριαρχία της κορυφής, το αυστηρό κλάδεμα διαταράσσει την ισορροπία ρίζας/κόμης, τα κούτσουρα εμποδίζουν τη διαμερισματοποίηση. Πηγή: Wikifarmer «Τα πιο συχνά λάθη», σεμινάριο. Φωτογραφία: Juan Emilio Prades Bel, CC BY-SA 4.0.</aside>
+</section>
 <section id="knot">
 <p class="eyebrow">Υγιεινή κλαδέματος</p>
 <h2>Καρκίνος της ελιάς: μπαίνει από τις πληγές</h2>
-<p class="lead" style="margin-bottom:32px;width:1600px;font-size:28px">Βακτήριο <i>Pseudomonas savastanoi</i>: όγκοι στα κλαδιά που τα αδυνατίζουν και τα ξεραίνουν. Μπαίνει από τομές κλαδέματος, χαλάζι, παγετό και ράβδισμα.</p>
-<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px">
-<div class="card in" style="padding:32px;--i:0"><h3>Μόνο σε ξηρό καιρό</h3><p class="txt">Η βροχή μεταφέρει το βακτήριο στις φρέσκες τομές.</p></div>
-<div class="card in" style="padding:32px;--i:1"><h3>Πρώτα τα υγιή</h3><p class="txt">Τα προσβεβλημένα δέντρα κλαδεύονται στο τέλος.</p></div>
-<div class="card in" style="padding:32px;--i:2"><h3>Απολύμανση εργαλείων</h3><p class="txt">Διάλυμα χλωρίνης 10%, ιδίως μετά από άρρωστο κλαδί.</p></div>
-<div class="card in" style="padding:32px;--i:3"><h3>Χαλκούχο μετά</h3><p class="txt">Ψεκασμός εντός 24 ωρών· οι τομές μένουν ευάλωτες ~2 εβδομάδες.</p></div>
-<div class="card in" style="padding:32px;--i:4"><h3>Έξω τα άρρωστα</h3><p class="txt">Κόβουμε κλαδιά με όγκους και τα απομακρύνουμε από τον ελαιώνα.</p></div>
-<div class="card in" style="padding:32px;--i:5"><h3>Λίγες πληγές</h3><p class="txt">Λιγότερες, σωστές τομές σημαίνουν λιγότερες πόρτες εισόδου.</p></div>
+<div class="cols">
+<div class="col" style="flex:none;width:450px;gap:12px">
+<img class="photo" src="images/knot.jpg" alt="Όγκος καρκίνου της ελιάς πάνω σε κλαδάκι με φύλλα" style="width:450px;height:560px">
+<p class="cap">Χαρακτηριστικός όγκος σε κλαδάκι ελιάς.</p>
 </div>
-<aside>Πηγή: UC IPM (University of California). Για τα σκευάσματα χαλκού ακολουθούμε την ετικέτα και τη σύσταση γεωπόνου. Μετά από χαλάζι ή παγετό, ψεκασμός με χαλκό επίσης.</aside>
+<div class="col" style="gap:22px">
+<p class="txt" style="font-size:28px">Βακτήριο <i>Pseudomonas savastanoi</i>. Δημιουργεί όγκους που αδυνατίζουν και ξεραίνουν τα κλαδιά. Μπαίνει από τομές κλαδέματος, χαλάζι, παγετό και ράβδισμα.</p>
+<div class="rule"><p class="n">1</p><p class="txt"><b>Μόνο σε ξηρό καιρό:</b> η βροχή μεταφέρει το βακτήριο στις φρέσκες τομές.</p></div>
+<div class="rule"><p class="n">2</p><p class="txt"><b>Πρώτα τα υγιή δέντρα,</b> τα προσβεβλημένα στο τέλος.</p></div>
+<div class="rule"><p class="n">3</p><p class="txt"><b>Απολύμανση εργαλείων</b> με διάλυμα χλωρίνης 10%, ιδίως μετά από άρρωστο κλαδί.</p></div>
+<div class="rule"><p class="n">4</p><p class="txt"><b>Χαλκούχο μέσα σε 24 ώρες·</b> οι τομές μένουν ευάλωτες ~2 εβδομάδες.</p></div>
+<div class="rule"><p class="n">5</p><p class="txt"><b>Κλαδιά με όγκους</b> κόβονται και απομακρύνονται από τον ελαιώνα.</p></div>
+</div>
+</div>
+<aside>Πηγή: UC IPM (University of California). Για τα σκευάσματα χαλκού ακολουθούμε την ετικέτα και τη σύσταση γεωπόνου. Μετά από χαλάζι ή παγετό, ψεκασμός με χαλκό επίσης. Όσο λιγότερες και πιο σωστές οι τομές, τόσο λιγότερες οι πόρτες εισόδου. Φωτογραφία: Hayan Alhasan, CC BY-SA 4.0.</aside>
 </section>
 <section id="summary" class="dark">
 <p class="cover-eyebrow" style="margin-bottom:16px">Ανακεφαλαίωση</p>
@@ -561,6 +763,46 @@ x-shape[kind=arrow-right]{display:block;clip-path:polygon(0 30%,60% 30%,60% 0,10
 <p class="dark-sub in" style="--i:3;width:1500px">Κλάδευε με κατανόηση: κάθε τομή είναι μήνυμα προς το δέντρο, και η ελιά πάντα απαντά.</p>
 <aside>Κλείσιμο: ορμόνες, κυριαρχία κορυφής, παραγωγική βλάστηση, αυστηρά κλαδέματα, διαχείριση παραφυάδων και λαίμαργων. Επόμενο βήμα: εφαρμογή στο χωράφι με αυτονομία και αυτοπεποίθηση.</aside>
 </section>
+<section id="videos" class="alt">
+<p class="eyebrow">Για εμβάθυνση</p>
+<h2>Βίντεο για να δείτε το κλάδεμα στην πράξη</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px">
+<div class="card in" style="--i:0;padding:32px"><x-icon name="Play" style="color:#7E5F10;width:44px;height:44px"></x-icon><h3>Λαίμαργοι: πώς τους διαχειριζόμαστε</h3><p class="cap">Michail Fragkiadakis</p><p class="txt"><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=rW5Qg9OcMow">youtu.be/rW5Qg9OcMow</a></p></div>
+<div class="card in" style="--i:1;padding:32px"><x-icon name="Play" style="color:#7E5F10;width:44px;height:44px"></x-icon><h3>Λάθη στο κλάδεμα: μακριοί βραχίονες</h3><p class="cap">Michail Fragkiadakis</p><p class="txt"><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=Ocff2QZazMM">youtu.be/Ocff2QZazMM</a></p></div>
+<div class="card in" style="--i:2;padding:32px"><x-icon name="Play" style="color:#7E5F10;width:44px;height:44px"></x-icon><h3>Κλάδεμα ελιάς για αρχάριους</h3><p class="cap">olive &amp; olive oil · kostas Agapitos</p><p class="txt"><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=vFG7dDLmOdQ">youtu.be/vFG7dDLmOdQ</a></p></div>
+<div class="card in" style="--i:3;padding:32px"><x-icon name="Play" style="color:#7E5F10;width:44px;height:44px"></x-icon><h3>Κλάδεμα νεαρών δέντρων, 1ος/2ος χρόνος</h3><p class="cap">The Greek Vineyard &amp; Oliveyard</p><p class="txt"><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=0VZDzEGctOA">youtu.be/0VZDzEGctOA</a></p></div>
+<div class="card in" style="--i:4;padding:32px"><x-icon name="Play" style="color:#7E5F10;width:44px;height:44px"></x-icon><h3>Κλάδεμα ανανέωσης σε ελιά</h3><p class="cap">Ingenious Pan · Δαιμόνιος Πάνας</p><p class="txt"><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=ykwzONSbgu4">youtu.be/ykwzONSbgu4</a></p></div>
+<div class="card in" style="--i:5;padding:32px"><x-icon name="Play" style="color:#7E5F10;width:44px;height:44px"></x-icon><h3>Pruning a medium density olive tree</h3><p class="cap">UCCE North Bay · στα αγγλικά</p><p class="txt"><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=cfHFr_3eYpM">youtu.be/cfHFr_3eYpM</a></p></div>
+</div>
+<aside>Βίντεο τρίτων στο YouTube. Οι τίτλοι και τα κανάλια επιβεβαιώθηκαν, όχι το περιεχόμενο λεπτό προς λεπτό. Ο Μ. Φραγκιαδάκης είναι ο ομιλητής του σεμιναρίου στο οποίο βασίζεται η παρουσίαση.</aside>
+</section>
+<section id="credits">
+<p class="eyebrow">Πηγές</p>
+<h2>Πηγές κειμένου και φωτογραφιών</h2>
+<div class="cols" style="gap:80px">
+<div class="col" style="gap:14px">
+<h3>Κείμενο</h3>
+<p class="cap">Σημειώσεις σεμιναρίου «Κλάδεμα: Κατανοώντας την Ελιά» (Μ. Φραγκιαδάκης)</p>
+<p class="cap">ΓΠΑ, Π. Ρούσσος: σημειώσεις «Pruning» και «Differentiation»</p>
+<p class="cap">ΥΠΑΑΤ: Γεωργικές προειδοποιήσεις για την ελιά</p>
+<p class="cap">Δήμος Βισαλτίας: Κλάδεμα ελιάς</p>
+<p class="cap">Wikifarmer: Σωστό κλάδεμα ελιάς · Αποκατάσταση από παγετό/φωτιά</p>
+<p class="cap">in.gr / agro-in: Κλάδεμα ανανέωσης</p>
+<p class="cap">UC ANR: Olive pruning · UC IPM: Olive knot</p>
+</div>
+<div class="col" style="gap:14px">
+<h3>Φωτογραφίες (Wikimedia Commons)</h3>
+<p class="cap">Ψαλίδι: PROPOLI87, CC BY-SA 4.0</p>
+<p class="cap">Ανθοταξίες: Júlio Reis, CC BY-SA 3.0</p>
+<p class="cap">Άνθη: Nefronus, CC BY-SA 4.0</p>
+<p class="cap">Κορωνέικη, Σητεία: Petro Stelte, CC BY-SA 4.0</p>
+<p class="cap">Νεαρή ελιά 1934: Internet Archive Book Images, χωρίς περιορισμούς</p>
+<p class="cap">Νάξος: Bouke ten Cate, CC BY 4.0 · Οστούνι: Ian Alexander, CC BY-SA 4.0</p>
+<p class="cap">Κούρεμα ελιών: Juan Emilio Prades Bel, CC BY-SA 4.0 · Καρκίνος: Hayan Alhasan, CC BY-SA 4.0</p>
+</div>
+</div>
+<aside>Όλες οι φωτογραφίες είναι από το Wikimedia Commons με ελεύθερη άδεια· οι άδειες CC BY-SA ζητούν αναφορά του δημιουργού, γι' αυτό υπάρχει αυτή η διαφάνεια. Τα σχέδια είναι πρωτότυπα.</aside>
+</section>
 
 </div>
 <div id="hud"></div>
@@ -569,6 +811,6 @@ const S=[...document.querySelectorAll('#stage>section')];let i=0;
 function fit(){const st=document.getElementById('stage');const k=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform=`scale(${k}) translate(-50%,-50%)`;}
 function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));document.getElementById('hud').textContent=(i+1)+' / '+S.length+'  ·  ← → αλλαγή · N σημειώσεις · F πλήρης οθόνη';location.hash=i+1;}
 addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))show(i+1);else if(['ArrowLeft','PageUp'].includes(e.key))show(i-1);else if(e.key==='Home')show(0);else if(e.key==='End')show(S.length-1);else if(e.key.toLowerCase()==='n')document.body.classList.toggle('notes');else if(e.key.toLowerCase()==='f'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();}});
-addEventListener('click',e=>show(e.clientX>innerWidth/2?i+1:i-1));
+addEventListener('click',e=>{if(e.target.closest('a'))return;show(e.clientX>innerWidth/2?i+1:i-1);});
 addEventListener('resize',fit);fit();show((parseInt(location.hash.slice(1))||1)-1);
 </script></body></html>
