@@ -1,5 +1,6 @@
 <!doctype html>
-<html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1F3A2B">
 <title>Η Ελιά: Λειτουργία & Σωστό Κλάδεμα</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&family=Commissioner:wght@400;500;600;700&display=swap">
 <style>
@@ -103,6 +104,54 @@ body.notes section.on>aside{display:block;position:absolute;left:0;right:0;botto
 x-shape[kind=arrow-right]{display:block;clip-path:polygon(0 30%,60% 30%,60% 0,100% 50%,60% 100%,60% 70%,0 70%)}
 x-icon[name=Play]{display:block;flex:none;background:currentColor;clip-path:polygon(20% 10%,90% 50%,20% 90%)}
 #hud{position:fixed;right:16px;bottom:12px;color:#aaa;font:14px Arial,sans-serif}
+
+body.m{overflow:auto;height:auto;background:var(--light)}
+html.m{height:auto;overflow:auto;background:var(--light)}
+body.m #stage{position:static;width:auto;height:auto;transform:none!important}
+body.m #stage>section{position:relative;display:flex!important;width:auto;height:auto;inset:auto;overflow:hidden;padding:32px 18px 36px!important;border-bottom:1px solid #D6CFB8}
+body.m #stage>section.dark{border-bottom-color:#2C4D39}
+body.m #stage>section>aside{display:none!important}
+body.m #stage .cols,body.m #stage .row{flex-direction:column!important;gap:16px!important;align-items:stretch!important}
+body.m #stage div[style*="grid"]{grid-template-columns:1fr!important;gap:14px!important;column-gap:0!important;row-gap:14px!important}
+body.m #stage div:not(.fig)[style*="width"],body.m #stage p[style*="width"],body.m #stage h1[style*="width"],body.m #stage h2[style*="width"]{width:auto!important;max-width:100%}
+body.m #stage [style*="gap"]{gap:14px!important}
+body.m #stage [style*="margin-bottom"]{margin-bottom:16px!important}
+body.m #stage [style*="margin-top"]{margin-top:16px!important}
+body.m #stage img{width:100%!important;height:auto!important;max-height:62vh;object-fit:cover}
+body.m #stage .stage img{height:180px!important}
+body.m #stage div:not(.fig)>svg{width:100%!important;height:auto!important}
+body.m #stage>section>svg[style*="absolute"]{width:70%!important;height:auto!important;opacity:.35}
+body.m #stage .fig{flex:none!important;align-self:center}
+body.m #stage .card,body.m #stage .step{padding:18px!important}
+body.m #stage .stage .body{padding:16px}
+body.m #stage p[style*="font-size"],body.m #stage h2[style*="font-size"]{font-size:16px!important}
+body.m #stage h3[style*="font-size"]{font-size:22px!important}
+body.m .eyebrow,body.m .cover-eyebrow,body.m .stage .when{font-size:12px!important;letter-spacing:2px}
+body.m h2{font-size:26px!important;margin-bottom:18px!important}
+body.m h3{font-size:18px!important}
+body.m .txt,body.m .lead,body.m ul.list li,body.m .card .txt,body.m .step .txt,body.m .rule .txt,body.m .term .txt{font-size:16px!important}
+body.m .small,body.m .cap,body.m .note,body.m .figlabel,body.m .stat .lbl{font-size:14px!important}
+body.m #stage .stat .num{font-size:34px!important}
+body.m .big{font-size:40px!important}
+body.m .cover-title{font-size:34px!important}
+body.m .dark-title,body.m #stage h2.dark-title{font-size:28px!important}
+body.m .cover-sub,body.m .dark-sub{font-size:17px!important}
+body.m #stage .rule .n,body.m #stage .step .n,body.m #stage .card .n{font-size:24px!important;width:32px}
+body.m .term .bn{width:30px;height:30px;line-height:30px;font-size:15px}
+body.m .dot{width:16px;height:16px;margin-top:4px}
+body.m .tag{font-size:14px}
+body.m .vid{padding:10px 14px;gap:10px;align-self:stretch}
+body.m .vid x-icon{width:22px;height:22px}
+body.m .vid .vt{font-size:15px!important}
+body.m #stage x-icon[style*="width"]{width:28px!important;height:28px!important}
+body.m #stage x-shape[kind=arrow-right]{transform:rotate(90deg);width:28px!important;height:16px!important}
+body.m #stage div[style*="width:72px"]{height:28px}
+body.m table.data{font-size:14px!important;display:block;overflow-x:auto}
+body.m #stage .row:has(> .figlabel){flex-direction:row!important}
+body.m #hud{display:none}
+#mode{position:fixed;right:12px;bottom:12px;z-index:9;font:600 14px Arial,sans-serif;color:#F4F1E8;background:#1F3A2B;border:1px solid #D9B860;border-radius:20px;padding:9px 14px;cursor:pointer;opacity:.9}
+body:not(.m) #mode{bottom:36px}
+
 </style></head><body>
 <div id="stage">
 <section id="cover" class="dark" style="justify-content:space-between">
@@ -806,11 +855,31 @@ x-icon[name=Play]{display:block;flex:none;background:currentColor;clip-path:poly
 
 </div>
 <div id="hud"></div>
+<button id="mode" type="button"></button>
 <script>
 const S=[...document.querySelectorAll('#stage>section')];let i=0;
-function fit(){const st=document.getElementById('stage');const k=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform=`scale(${k}) translate(-50%,-50%)`;}
-function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));document.getElementById('hud').textContent=(i+1)+' / '+S.length+'  ·  ← → αλλαγή · N σημειώσεις · F πλήρης οθόνη';location.hash=i+1;}
-addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))show(i+1);else if(['ArrowLeft','PageUp'].includes(e.key))show(i-1);else if(e.key==='Home')show(0);else if(e.key==='End')show(S.length-1);else if(e.key.toLowerCase()==='n')document.body.classList.toggle('notes');else if(e.key.toLowerCase()==='f'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();}});
-addEventListener('click',e=>{if(e.target.closest('a'))return;show(e.clientX>innerWidth/2?i+1:i-1);});
-addEventListener('resize',fit);fit();show((parseInt(location.hash.slice(1))||1)-1);
+const st=document.getElementById('stage'),btn=document.getElementById('mode');
+// Figures drawn with pinned labels keep their fixed size and are zoomed to fit in reading mode.
+document.querySelectorAll('#stage div[style*="position:relative"]').forEach(d=>d.classList.add('fig'));
+let pref=null;try{pref=localStorage.getItem('elia-mode')}catch(e){}
+const phone=()=>Math.min(innerWidth,innerHeight)<600||(innerWidth<innerHeight&&innerWidth<1000);
+let mode=pref||(phone()?'read':'slides');
+function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform=`scale(${k}) translate(-50%,-50%)`;}
+function fitFigs(){document.querySelectorAll('#stage .fig').forEach(f=>{f.style.zoom='';if(mode!=='read')return;const w=parseFloat(f.style.width)||f.offsetWidth;const avail=f.parentElement.clientWidth;f.style.zoom=Math.min(1,avail/w);});}
+function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));document.getElementById('hud').textContent=(i+1)+' / '+S.length+'  ·  ← → αλλαγή · N σημειώσεις · F πλήρης οθόνη';history.replaceState(null,'','#'+(i+1));}
+function apply(){
+  document.body.classList.toggle('m',mode==='read');document.documentElement.classList.toggle('m',mode==='read');
+  btn.textContent=mode==='read'?'▶ Διαφάνειες':'📖 Ανάγνωση';
+  if(mode==='read'){st.style.transform='none';fitFigs();}else{fitFigs();fit();show(i);}
+}
+btn.addEventListener('click',e=>{e.stopPropagation();mode=mode==='read'?'slides':'read';try{localStorage.setItem('elia-mode',mode)}catch(err){}apply();if(mode==='read')S[i].scrollIntoView();});
+addEventListener('keydown',e=>{if(mode==='read')return;if(['ArrowRight','PageDown',' '].includes(e.key))show(i+1);else if(['ArrowLeft','PageUp'].includes(e.key))show(i-1);else if(e.key==='Home')show(0);else if(e.key==='End')show(S.length-1);else if(e.key.toLowerCase()==='n')document.body.classList.toggle('notes');else if(e.key.toLowerCase()==='f'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();}});
+addEventListener('click',e=>{if(mode==='read'||e.target.closest('a,button'))return;show(e.clientX>innerWidth/2?i+1:i-1);});
+let tx=null,ty=null;
+addEventListener('touchstart',e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY;},{passive:true});
+addEventListener('touchend',e=>{if(mode==='read'||tx===null)return;const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;tx=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy))show(dx<0?i+1:i-1);},{passive:true});
+addEventListener('resize',()=>{if(!pref){const m=phone()?'read':'slides';if(m!==mode){mode=m;apply();return;}}if(mode==='read')fitFigs();else fit();});
+i=Math.max(0,Math.min(S.length-1,(parseInt(location.hash.slice(1))||1)-1));
+apply();
+if(mode==='read'&&i>0)S[i].scrollIntoView();
 </script></body></html>
